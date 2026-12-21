@@ -27,7 +27,8 @@ tmp/
 # Ignore all contents inside a folder
 .claude/
 .codex/
-.agents/
+.agents/*
+!.agents/environment.json
 AGENTS.md
 CLAUDE.md
 skills-lock.json
